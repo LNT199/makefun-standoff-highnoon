@@ -1,3 +1,4 @@
+# Copy entry.jpg to /output/entry.png without converting the image.
 """A wordless western high-noon standoff pits a robot vacuum against
 one stubborn sock on a living-room rug.
 """
